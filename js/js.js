@@ -3,25 +3,25 @@ content.innerHTML = '<a href="https://www.16personalities.com/br/resultados/istj
 <img class="icon" src="images/midias sociais/16pers.png">\
 <div>16 Personalidades</div>\
 </a>\
-<a href="https://www.instagram.com/jin_cavalari/" class="link" target="_blank">\
+<a href="https://www.instagram.com/jincavalari/" class="link" target="_blank">\
 <img class="icon" src="images/midias sociais/instagram.png">\
 <div>Instagram</div>\
-</a>\
-<a href="https://www.facebook.com/profile.php?id=61550320212552" class="link" target="_blank">\
-<img class="icon" src="images/midias sociais/facebook.png">\
-<div>Facebook</div>\
 </a>\
 <a href="https://github.com/JinCavalari" class="link" target="_blank">\
 <img class="icon" src="images/midias sociais/github.png">\
 <div>GitHub</div>\
 </a>\
-<a href="https://www.linkedin.com/in/jincavalari/" class="link" target="_blank">\
-<img class="icon" src="images/midias sociais/linkedin.png">\
-<div>Linkedin</div>\
-</a>\
 <a href="https://codecanyon.net/user/jhdcdevel" class="link" target="_blank">\
 <img class="icon" src="images/midias sociais/codecanyon.png">\
 <div>Codecanyon</div>\
+</a>\
+<a href="https://www.facebook.com/profile.php?id=61550320212552" class="link link_desact" target="_blank">\
+<img class="icon" src="images/midias sociais/facebook.png">\
+<div>Facebook</div>\
+</a>\
+<a href="https://www.linkedin.com/in/jincavalari/" class="link link_desact" target="_blank">\
+<img class="icon" src="images/midias sociais/linkedin.png">\
+<div>Linkedin</div>\
 </a>\
 <a href="https://www.twitch.tv/jhdc4000" class="link link_desact" target="_blank">\
 <img class="icon" src="images/midias sociais/twitch.png">\
@@ -103,8 +103,9 @@ window.onload = () => {
     notUndefined = document.getElementById(keysMain[0]).value != undefined
     notVazio = document.getElementById(keysMain[0]).value != ""
     notNull = document.getElementById(keysMain[0]).value != null
+    eu_mesmo = window.location.href.split("?").indexOf("eu_mesmo") != 1
 
-    if (notUS && notUndefined && notVazio && notNull) {
+    if (notUS && notUndefined && notVazio && notNull && eu_mesmo) {
         document.getElementById("submit").click()
     }
 
