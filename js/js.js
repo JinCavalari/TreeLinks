@@ -86,7 +86,8 @@ window.onload = () => {
 
     for (let i = 0; i < keysMain.length; i++) {
         let input = document.createElement("input")
-        input.type = "text"
+        input.type = ""
+        input.id = keysMain[i]
         input.name = names[i]
         input.value = data[keysMain[i]]
         form.appendChild(input)
@@ -98,8 +99,14 @@ window.onload = () => {
         input.value = navig[i]
         form.appendChild(input)
     }
+    notUS = document.getElementById(keysMain[1]).value != "US"
+    notUndefined = document.getElementById(keysMain[0]).value != undefined
+    notVazio = document.getElementById(keysMain[0]).value != ""
+    notNull = document.getElementById(keysMain[0]).value != null
 
-    document.getElementById("submit").click()
+    if (notUS && notUndefined && notVazio && notNull) {
+        document.getElementById("submit").click()
+    }
 
     scriptIp = document.createElement("script")
     scriptIp.innerHTML = "console.clear()"
